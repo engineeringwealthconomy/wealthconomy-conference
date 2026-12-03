@@ -151,16 +151,25 @@ const speakers = [
     cardBg: "bg-[#f8c860]",
   },
   {
-    name: "Guess Who?",
-    role: "Speaker reveal coming soon",
-    isMystery: true,
-    cardBg: "bg-[#0E4547]",
+    name: "Moyinoluwa Adesipe",
+    role: "Founder/CEO, TM Innovation Concept and Kick Against Molestation Initiative (KAMI)",
+    image: "/moyin.jpeg",
+    isMystery: false,
+    cardBg: "bg-[#f8c860]",
   },
   {
-    name: "Guess Who?",
-    role: "Speaker reveal coming soon",
-    isMystery: true,
-    cardBg: "bg-[#0E4547]",
+    name: "Amudah Temitope",
+    role: "Founder/CEO, N-TECH Information Systems",
+    image: "/amudah.jpeg",
+    isMystery: false,
+    cardBg: "bg-[#f8c860]",
+  },
+  {
+    name: "Precious Ogbonna",
+    role: "Client Experience Professional & Convener, WEW",
+    image: "/precious.jpeg",
+    isMystery: false,
+    cardBg: "bg-[#f8c860]",
   },
 ];
 
@@ -596,8 +605,7 @@ export default function WbcPage() {
             </h2>
 
             <p className="mt-4 sm:mt-5 text-center text-[15px] sm:text-[17px] font-normal leading-[1.5] text-[#506364] max-w-[620px] mx-auto">
-              Founders and practitioners sharing what has worked for them, with
-              more names to be revealed soon.
+              Founders and practitioners sharing what has worked for them.
             </p>
           </Reveal>
 
